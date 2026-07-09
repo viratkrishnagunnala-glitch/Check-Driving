@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Check if you are old enough to drive</title>
+<style>
+    body{
+    background-image:url(https://goldenwheeldrivingschool.com/wp-content/uploads/2025/02/road-test-tips-1024x585.jpg);
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+div{
+    border:1px solid teal;
+    background-color:teal;
+    border-radius:10px;
+    width:300px;
+    padding:15px;
+}
+button{
+    background-color:green;
+    border:1px solid green;
+    border-radius:5px;
+    padding:5px;
+}
+</style>
+</head>
+<body>
+<center>
+<h3>Driving Allowance</h3>
+<div>
+<input placeholder="Please enter your age (eg. 10)" type="number" id="inputage">
+<br><br>
+<button onclick="checkDriving()">Check Allowance</button>
+<h4 id="allowance"></h4>
+</div>
+</center>
+<!-- another comment for no reason -->
+<script>
+function checkDriving(){
+    let a = document.getElementById("inputage").value;
+    if(a>=18){
+        document.getElementById("allowance").innerHTML = "You are allowed to drive";
+    }
+    else{
+        document.getElementById("allowance").innerHTML = "You are not allowed to drive till you age drives to 18";
+    }
+
+}
+</script>
+</body>
+</html>
